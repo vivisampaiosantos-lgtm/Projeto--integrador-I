@@ -1,0 +1,283 @@
+{
+  "schemaVersion": "1.0.0",
+  "worksheetVersion": "1.0.0",
+  "rubricVersion": "1.0.0",
+  "team": {
+    "name": "Vitória Sampaio dos Santos, Jhonata Vieira, Ítalo Pires,Daniele conceição e João Gabriel ",
+    "date": "2026-12-03",
+    "track": "permanencia",
+    "repository": "",
+    "declaration": true
+  },
+  "members": [
+    {
+      "id": "m-e8ce64e7-d113-4d62-b031-62b4ccae670c",
+      "name": "João Gabriel ",
+      "role": "Observador ",
+      "contribution": "Eu planejei o roteiro de observação e acompanhei a execução simulada das etapas principais da atividade no cenário fictício.",
+      "improvement": "Ajudei a definir os pontos de foco da observação.",
+      "risk": "Percebi que observar não mostra todas as regras dos documentos.",
+      "learning": "Preciso aprender a separar factos observados de suposições.",
+      "reviewed": true
+    },
+    {
+      "id": "m-5c9d1134-c4af-48ad-815e-928122dfec45",
+      "name": "Vitória Sampaio ",
+      "role": "Observação ",
+      "contribution": "Eu observei a execução das etapas principais da tarefa.",
+      "improvement": "Ajudei a diferenciar o que era facto do que era hipótese.",
+      "risk": "Percebi o risco de anotar dados pessoais sensíveis.",
+      "learning": "Preciso aprender a identificar gargalos mais rápido.",
+      "reviewed": true
+    },
+    {
+      "id": "m-07a721ee-d8ec-4d54-92ee-e9f7e4de485e",
+      "name": "Jhonata Vieira ",
+      "role": "Observador ",
+      "contribution": "Eu comparei os passos observados com as regras dos cartões.",
+      "improvement": "Ajudei a definir o nível de confiança dos registos.",
+      "risk": "Percebi uma divergência no tempo de execução da tarefa.",
+      "learning": "Preciso aprender a cruzar melhor a observação com a entrevista.",
+      "reviewed": true
+    },
+    {
+      "id": "m-eea24700-ccf3-4369-b19e-e71abc99673f",
+      "name": "Italo Pires ",
+      "role": "Entrevistador",
+      "contribution": "Eu fiz perguntas abertas ao papel fictício na entrevista.",
+      "improvement": "Melhorei a pergunta final para o entrevistado acrescentar ideias.",
+      "risk": "Percebi que o entrevistado pode esquecer passos por falha de memória.",
+      "learning": "Preciso aprender a fazer perguntas sem sugerir respostas.",
+      "reviewed": true
+    },
+    {
+      "id": "m-4927eb2e-72ed-4d6c-ab70-2037de87e24d",
+      "name": "Daniele conceição ",
+      "role": "Entrevistador ",
+      "contribution": "Eu anotei as respostas e perguntei os motivos das decisões.",
+      "improvement": "Melhorei a pergunta final para o entrevistado acrescentar ideias.",
+      "risk": "Percebi que o entrevistado pode esquecer passos por falha de memória.",
+      "learning": "Preciso aprender a resumir falas longas em frases curtas.",
+      "reviewed": true
+    }
+  ],
+  "m1": {
+    "objective": "Como podemos identificar os principais fatores que levam à evasão escolar no IFMA e quais condições podem contribuir para a permanência dos estudantes?",
+    "need": "Porque a evasão escolar prejudica a formação dos estudantes e pode estar relacionada a dificuldades financeiras, transporte, alimentação, aprendizagem e outros fatores. Compreender essas causas é importante para pensar em formas de melhorar a permanência dos alunos na instituição.",
+    "decision": "Utilizaremos os resultados da investigação para desenvolver um diagnóstico e propor ações que possam ajudar a instituição a identificar dificuldades e criar estratégias de prevenção da evasão escolar.",
+    "source": "Dados institucionais do IFMA, pesquisas e estudos sobre evasão escolar, informações da assistência estudantil, documentos educacionais e materiais sobre permanência estudantil.",
+    "assumption": "Imaginamos que dificuldades financeiras, problemas com transporte, alimentação e dificuldades de aprendizagem possam estar entre os principais motivos da evasão. Porém, ainda precisamos investigar para descobrir quais fatores realmente têm maior influência."
+  },
+  "m2": {
+    "techniques": [
+      {
+        "id": "t-4ddd281f-2f95-4210-89fa-aa3ed2983fa9",
+        "role": "principal",
+        "kind": "documental",
+        "source": "Documentos institucionais do IFMA, como regulamentos, relatórios acadêmicos, documentos da assistência estudantil e dados estatísticos sobre frequência, evasão e permanência dos estudantes.",
+        "purpose": "Queremos identificar quais informações a instituição já possui sobre a evasão escolar, quais fatores são registrados e quais medidas existem para incentivar a permanência dos estudantes.",
+        "evidence": "Esperamos encontrar informações sobre índices de evasão, frequência escolar, dificuldades acadêmicas, programas de assistência estudantil e ações desenvolvidas para evitar que os alunos abandonem os estudos.",
+        "limitation": "A  análise documental pode não mostrar os motivos pessoais dos estudantes, pois nem todas as dificuldades são registradas em documentos. Também pode deixar de apresentar experiências e opiniões dos próprios alunos.",
+        "justification": "Escolhemos a análise documental porque ela permite consultar informações já existentes e compreender melhor a realidade da instituição. Diferentemente de uma entrevista, que busca conhecer experiências individuais, essa técnica ajuda a identificar dados, registros e medidas institucionais relacionados à evasão escolar.",
+        "responsible": "m-e8ce64e7-d113-4d62-b031-62b4ccae670c"
+      },
+      {
+        "id": "t-ca10f8d4-c9c0-4dac-9da5-59d81cf50934",
+        "role": "complementar",
+        "kind": "entrevista",
+        "source": "Um papel fictício correspondente ao responsável pelo acervo ou à pessoa que executa a atividade principal do processo analisado (ex: o(a) Bibliotecário(a) Fictício(a) ou o(a) Operador(a) do Sistema Fictício).",
+        "purpose": "Queremos entender os motivos, os passos detalhados que a pessoa realiza no dia a dia, quais são as principais dificuldades encontradas e como ela explica a execução da atividade com suas próprias palavras.  ",
+        "evidence": "Respostas anotadas sobre o fluxo de trabalho, etapas observadas na fala do entrevistado, justificativas para certas decisões e exemplos práticos de como a tarefa é tratada no cenário fictício.",
+        "limitation": "Pode deixar de mostrar regras formais ou detalhes técnicos escondidos em documentos, pois a entrevista depende exclusivamente da memória e da percepção do entrevistado, que pode omitir passos que considera óbvios.  ",
+        "justification": "Escolhemos a entrevista porque ela ajuda a compreender os motivos e o contexto humano por trás da atividade, diferentemente de uma análise de documentos que apenas mostraria regras estáticas.  ",
+        "responsible": "m-eea24700-ccf3-4369-b19e-e71abc99673f"
+      }
+    ]
+  },
+  "m3": {
+    "questions": [
+      {
+        "id": "q-858120e3-b04a-4c0a-bc53-bc1398c85259",
+        "category": "contexto",
+        "text": "Como você descreveria a realidade dos estudantes em relação à permanência no IFMA?",
+        "purpose": "Para compreender melhor o contexto dos estudantes e os desafios enfrentados durante o curso."
+      },
+      {
+        "id": "q-d951e560-dfdb-490d-a336-bcd00c979a03",
+        "category": "pessoas",
+        "text": "Quais são as principais dificuldades enfrentadas pelos estudantes para continuar estudando?",
+        "purpose": "Para conhecer as experiências dos estudantes e identificar dificuldades que podem contribuir para a evasão escolar."
+      },
+      {
+        "id": "q-e01eb990-8d14-473d-a9cf-20c7ade2fcbb",
+        "category": "processo",
+        "text": "Como funciona o acompanhamento dos estudantes que apresentam dificuldades para continuar os estudos?",
+        "purpose": "Para entender quais procedimentos a instituição utiliza para acompanhar e apoiar os estudantes."
+      },
+      {
+        "id": "q-c00b3008-068a-4679-91f7-3a68aa9cfa7a",
+        "category": "problema",
+        "text": "Quais situações podem levar um estudante a pensar em abandonar o curso?",
+        "purpose": "Para identificar os principais problemas que podem contribuir para a evasão escolar."
+      },
+      {
+        "id": "q-5216533c-5633-48f7-90a1-c87f1fc68543",
+        "category": "resultado",
+        "text": "Quais ações poderiam ajudar a diminuir a evasão escolar e melhorar a permanência dos estudantes?",
+        "purpose": "Para conhecer possíveis soluções que contribuam para a continuidade dos estudos."
+      },
+      {
+        "id": "q-9d19560a-597a-451a-92f9-297ebea1e40a",
+        "category": "validacao",
+        "text": "Na sua opinião, as ações de apoio oferecidas pelo IFMA atendem às necessidades dos estudantes?",
+        "purpose": "Para compreender se as medidas existentes são suficientes e identificar possíveis melhorias."
+      },
+      {
+        "id": "q-27cc1e87-7546-4762-b22e-478de203ae97",
+        "category": "fechamento",
+        "text": "Há algo importante que não perguntamos?",
+        "purpose": "Há algo importante sobre a evasão escolar ou a permanência estudantil que não perguntamos?"
+      }
+    ],
+    "observation": {
+      "activity": " processo de acompanhamento de um estudante que apresenta dificuldades para continuar frequentando as aulas.",
+      "boundaries": "Começa quando a instituição identifica faltas frequentes ou dificuldades do estudante e termina quando a situação é analisada e são propostas medidas de acompanhamento.",
+      "people": "Estudante;\nProfessor;\nCoordenação de curso;\nAssistência estudantil;\nEquipe pedagógica.",
+      "tools": "Registros de frequência, formulários de acompanhamento, relatórios acadêmicos, sistema escolar e documentos da assistência estudantil.",
+      "transfers": " professor identifica as dificuldades e comunica à coordenação. A coordenação encaminha a situação para a equipe responsável, que analisa o caso e verifica quais medidas de apoio podem ser oferecidas.",
+      "delays": "Podem ocorrer atrasos na comunicação entre os setores, demora na análise da situação e falta de informações suficientes sobre as dificuldades enfrentadas pelo estudante.",
+      "practice": " previsto é que os estudantes com dificuldades recebam acompanhamento e orientação. Na prática, esse acompanhamento pode variar conforme a disponibilidade de profissionais, recursos e informações.",
+      "record": "Registrar as etapas realizadas, os setores envolvidos, os documentos consultados e o tempo de atendimento, sem fazer julgamentos sobre os profissionais ou estudantes."
+    },
+    "document": {
+      "name": "Relatório fictício de acompanhamento da frequência e permanência dos estudantes do IFMA.",
+      "author": "Coordenação de Registro Escolar, em conjunto com a equipe pedagógica.",
+      "version": "Versão fictícia 1, sem data indicada.",
+      "purpose": "Para orientar a aplicação da etapa final de uma entrevista ou questionário de pesquisa sobre evasão escolar e permanência estudantil, garantindo que o aplicador saiba o que perguntar e qual é o objetivo metodológico dessa questão aberta.",
+      "terms": "\"Evasão escolar\" e \"permanência estudantil\": precisam de definição clara para que o participante entenda exatamente a diferença entre abandonar os estudos definitivamente, faltar com frequência ou o que caracteriza o apoio para continuar estudando.\n\"Participante\": não especifica se o público-alvo da pesquisa são alunos, ex-alunos, professores, gestores ou familiares.",
+      "rules": "O trecho orienta a fazer uma pergunta aberta de encerramento (\"Há algo importante sobre a evasão escolar ou a permanência estudantil que não perguntamos?\") com o objetivo específico de abrir espaço para o participante acrescentar informações e opiniões relevantes que não foram cobertas pelas perguntas anteriores.",
+      "gaps": "Falta informar o contexto de aplicação: não diz a quem a pergunta se destina (estudantes, docentes ou responsáveis), em que formato será aplicada (entrevista oral, formulário impresso ou digital), se a resposta é obrigatória ou opcional e como os dados coletados serão registados.",
+      "restrictions": "O trecho não informa quem tem permissão de acesso ou compartilhamento. Como o documento não traz essa regra explícita, não é possível presumir se o acesso é público ou restrito à equipa de pesquisa, sendo necessária autorização dos responsáveis pelo estudo.",
+      "unanswered": "Como o pesquisador deve agir ou registar a resposta caso o participante relate uma situação sensível ou urgente nessa pergunta aberta (por exemplo, denúncias de violência, problemas graves de saúde ou pedido de ajuda imediata para não abandonar a escola)?"
+    },
+    "ai": {
+      "used": "",
+      "tool": "",
+      "purpose": "",
+      "prompt": "",
+      "summary": "",
+      "decision": "",
+      "validator": ""
+    }
+  },
+  "m4": {
+    "authorization": {
+      "answer": "yes",
+      "decision": "Mesmo com a autorização aprovada para o exercício, garantiremos que a aplicação ocorra apenas dentro do ambiente escolar/académico simulado, respeitando os limites definidos pelo orientador e mantendo o sigilo absoluto das respostas coletadas."
+    },
+    "explained": {
+      "answer": "no",
+      "decision": "Antes de fazer qualquer pergunta, faremos uma breve apresentação oral ou escrita explicando claramente que o objetivo da pesquisa é compreender os fatores de evasão e permanência escolar, garantindo que ninguém responda sem saber para que os dados serão usados."
+    },
+    "refusal": {
+      "answer": "pending",
+      "decision": "Informaremos de forma explícita, logo no início, que a participação é totalmente voluntária, que o participante pode recusar responder a qualquer pergunta ou desistir a qualquer momento, e que essa decisão não trará qualquer prejuízo académico, disciplinar ou pessoal. "
+    },
+    "recording": {
+      "answer": "na",
+      "decision": "Como a coleta será feita apenas por meio de anotações escritas ou formulário sem registo de voz ou imagem, evitaremos qualquer captação de áudio ou vídeo, reduzindo a exposição do participante e protegendo ainda mais a sua identidade. "
+    },
+    "personal": {
+      "answer": "no",
+      "decision": "Nomes próprios, números de matrícula, turma específica, morada, contactos ou relatos de situações muito particulares poderiam identificar o participante. Para evitar incluir esses dados, orientaremos a pessoa a não escrever nomes nem detalhes identificáveis na resposta aberta e, caso apareçam espontaneamente, faremos a anonimização imediata (substituindo por códigos como \"Participante 1\") antes de registar ou analisar o material."
+    },
+    "substitution": {
+      "answer": "yes",
+      "decision": "Utilizaremos apenas dados totalmente anonimizados (agrupados por temas gerais, como \"dificuldade de transporte\" ou \"apoio familiar\") ou exemplos fictícios criados apenas para ilustrar o funcionamento do roteiro no exercício, garantindo que nenhuma resposta seja associada a um estudante ou participante real."
+    },
+    "ai": {
+      "answer": "pending",
+      "decision": "Como ainda não há confirmação formal sobre a política de privacidade e autorização para uso de IA neste exercício, não enviaremos respostas reais ou identificáveis dos participantes para ferramentas de inteligência artificial, limitando o uso da IA apenas à revisão metodológica de perguntas genéricas ou exemplos fictícios."
+    },
+    "access": "Apenas os integrantes do grupo de trabalho e o professor orientador da atividade, dentro do ambiente controlado do exercício simulado.",
+    "validator": "O professor orientador ou o coordenador pedagógico responsável pela atividade, para validar se as categorias criadas a partir das respostas abertas estão corretas e isentas de juízos de valor. ",
+    "citation": "Indicaremos o título do roteiro (\"Roteiro de Pesquisa sobre Evasão Escolar e Permanência Estudantil — Pergunta de Encerramento\"), o grupo responsável pela elaboração e a versão atual do exercício simulado. ",
+    "publication": "Nomes de estudantes, familiares ou professores, turmas específicas, relatos de situações privadas/familiares sensíveis e qualquer dado que permita identificar quem respondeu ao questionário.",
+    "risks": "A exposição indevida da identidade de um aluno que relatou problemas pessoais ou críticas à escola, gerando constrangimento, estigmatização ou retaliações, além de interpretações equivocadas caso as respostas sejam tiradas de contexto. ",
+    "mitigation": "Removeremos todos os identificadores pessoais (anonimização), restringiremos o acesso aos registos apenas à equipa autorizada e ao professor, utilizaremos apenas exemplos fictícios nas apresentações e validaremos a análise antes de qualquer partilha."
+  },
+  "m5": {
+    "type": "synthetic",
+    "participants": [
+      "m-e8ce64e7-d113-4d62-b031-62b4ccae670c"
+    ],
+    "scenario": "Criamos o cartão fictício de um estudante do ensino médio que trabalha no turno oposto para ajudar nas despesas de casa e enfrenta dificuldade de transporte para chegar às aulas. O objetivo foi testar se a pergunta de encerramento permite que esse perfil relate fatores externos que não apareceram nas questões anteriores.",
+    "roles": "Um integrante atuou como entrevistador fazendo a pergunta do roteiro, outro interpretou o participante fictício lendo o cartão sintético e o terceiro registou as observações e pontos de melhoria ",
+    "worked": "\"Há algo importante sobre a evasão escolar ou a permanência estudantil que não perguntamos?\" — Esta pergunta ajudou porque deu abertura para o participante fictício mencionar a sobrecarga entre trabalho e transporte, que não estava explícita nas perguntas fechadas.",
+    "confusing": "Os termos técnicos \"evasão escolar\" e \"permanência estudantil\" causaram uma breve hesitação durante o teste, pois soaram demasiado formais para um estudante responder de forma espontânea.",
+    "leading": "Não. A pergunta é aberta e neutra, pois não induz o participante a concordar com um problema específico nem apresenta exemplos que direcionem a resposta.",
+    "sensitive": "Sim. No cenário simulado, o relato envolveu dificuldades financeiras familiares e problemas de saúde em casa, informações sensíveis que exigiriam anonimização imediata e sigilo absoluto para não expor o estudante.",
+    "contradiction": "Não houve contradição entre os registos fictícios, mas notou-se que a pergunta usa termos técnicos enquanto o restante da conversa exige uma linguagem mais acessível ao aluno.",
+    "difficulty": "Como a pergunta é muito ampla (\"Há algo importante...\"), o participante fictício demorou a organizar o pensamento, mostrando que o entrevistador precisa dar alguns segundos de silêncio sem interromper nem sugerir exemplos.",
+    "change": "Substituímos os termos técnicos \"evasão escolar\" e \"permanência estudantil\" por uma linguagem mais simples e direta, focada na experiência do dia a dia do estudante.",
+    "reason": "Para evitar dúvidas sobre o significado de termos académicos e deixar o participante mais confortável para partilhar motivos reais que ajudam ou dificultam a continuidade nos estudos.",
+    "before": "\"Há algo importante sobre a evasão escolar ou a permanência estudantil que não perguntamos?\"",
+    "after": "\"Antes de encerrarmos, existe algum outro motivo, dificuldade ou apoio que faça diferença para continuar estudando — ou para alguém desistir da escola — sobre o qual ainda não conversamos?\"",
+    "summary": "\"Trocamos termos técnicos como 'evasão' e 'permanência' por expressões do quotidiano como 'continuar estudando' e 'desistir da escola', tornando a pergunta mais clara e acolhedora."
+  },
+  "m6": {
+    "records": [
+      {
+        "id": "e-3fc1e503-fb72-46d2-acc8-565c8acc855b",
+        "raw": "O participante fictício relatou que trabalha no turno oposto às aulas para ajudar nas despesas de casa e enfrenta falta de transporte público regular no horário de saída da escola.",
+        "source": "Cartão sintético do Participante Fictício 1 (estudante do ensino médio), obtido durante a fala simulada na pergunta aberta de encerramento do roteiro.",
+        "justification": "Confiança média. Trata-se de um relato único simulado com base num cartão fictício criado para o exercício; ainda não foi cruzado com registos de frequência escolar ou com outras entrevistas do mesmo grupo.",
+        "validator": "O professor orientador da atividade e a coordenação pedagógica da escola, numa etapa autorizada de validação dos dados.",
+        "relation": "Mostra na prática que a pergunta final aberta consegue captar fatores externos à sala de aula (como trabalho e transporte) que influenciam diretamente a permanência ou a evasão escolar.",
+        "restriction": "É proibido divulgar nomes reais, horários ou rotas específicas que identifiquem o trajeto do estudante, bem como detalhes financeiros ou familiares privados; o registo só pode ser usado de forma anonimizada e agrupada por tema.",
+        "classification": "achado",
+        "confidence": "media"
+      },
+      {
+        "id": "e-e3a49ae3-d53a-4bdb-b545-c7e0c217c0f7",
+        "raw": "O papel fictício indica que o processo de atendimento pode sofrer atrasos devido à falta de validação prévia de documentos.  ",
+        "source": "Veio do cartão fictício referente ao setor de atendimento ao cliente.",
+        "justification": "Porque descreve uma situação comum no cenário, mas ainda não foi cruzada com todas as fontes. ",
+        "validator": "O(a) analista de processos ou o responsável fictício pela validação.",
+        "relation": "Ajuda a entender onde ocorrem os principais gargalos operacionais no fluxo simulado.",
+        "restriction": "Restrição de uso de dados pessoais reais do cenário de testes. ",
+        "classification": "hipotese",
+        "confidence": "media"
+      },
+      {
+        "id": "e-2c0302b4-dc89-4de6-a708-6d16bc46cf96",
+        "raw": "Falta confirmar se o sistema fictício gera relatórios automáticos de auditoria.",
+        "source": "Do documento descritivo do sistema de controle fictício. ",
+        "justification": "Pois o documento menciona o recurso de forma superficial e inconclusiva.",
+        "validator": "O projetista do sistema ou o gestor responsável pelo acervo. ",
+        "relation": "Identifica lacunas que precisam ser resolvidas antes da especificação final dos requisitos.",
+        "restriction": "Informações técnicas de infraestrutura que não constam no escopo fictício autorizado. ",
+        "classification": "pendencia",
+        "confidence": "media"
+      },
+      {
+        "id": "e-aacb761e-d4e6-42c5-aa6a-ca9777c85ff2",
+        "raw": "O procedimento oficial e validado para o registo e validação de dados no sistema simulado. ",
+        "source": "Veio do documento normativo ou do cartão de diretrizes principal do projeto fictício. ",
+        "justification": "Porque a informação é direta, oficial dentro do cenário e foi confirmada por múltiplas fontes documentais.",
+        "validator": "O(a) administrador(a) do sistema ou o(a) responsável técnico(a) pelo acervo.",
+        "relation": "Garante uma base sólida e correta para definir os fluxos de trabalho e as regras essenciais da Missão 1.",
+        "restriction": "Quaisquer dados de identificação pessoal ou restrições técnicas confidenciais que fujam ao escopo simulado.",
+        "classification": "evidencia",
+        "confidence": "alta"
+      }
+    ],
+    "limitation": "Há uma contradição leve entre o tempo estimado de atendimento no cartão fictício e o relatório de desempenho simulado. ",
+    "needs": "A necessidade de um campo de rastreabilidade rápida para os itens do acervo, que será melhor formalizada na Aula 08.  "
+  },
+  "exportedAt": "2026-12-04T11:07:03.555Z",
+  "score": {
+    "xp": 100,
+    "grade": 10
+  }
+}
